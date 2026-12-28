@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="Polyscribe logo" width="96" height="96">
+
 # Polyscribe
 
 Polyscribe is a voice notes app for iPhone that transcribes on your device, even when you switch between languages in one note.
