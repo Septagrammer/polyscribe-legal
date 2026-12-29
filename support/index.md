@@ -37,7 +37,7 @@ Polyscribe is a voice notes app for iPhone that transcribes on your device, even
 
 ## Privacy
 
-Your recordings and transcripts never leave your iPhone. See the [Privacy Policy](../privacy/).
+Transcription runs on your iPhone. With iCloud Sync on (Settings > iCloud), your notes are also stored in your private iCloud and appear on your other iPhones; the developer cannot access them. See the [Privacy Policy](../privacy/).
 
 ## Contact
 
